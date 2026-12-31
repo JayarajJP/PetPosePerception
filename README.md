@@ -34,7 +34,7 @@ Refer to the `results/` directory for the confusion matrix and sample video pred
 PetPosePerception/
 ├── dataset/
 ├── processed_dataset/
-├── docs/
+├── docs/Pet_Pose_Perception_Design_Document.pdf
 ├── results/
 ├── train.py
 ├── test.py
