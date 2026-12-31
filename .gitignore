@@ -1,0 +1,15 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary outputs
+predictions.csv
+runs/
+outputs/
+
+# System files
+.DS_Store

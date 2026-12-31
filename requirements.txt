@@ -1,0 +1,10 @@
+# Python 3.10
+torch==2.5.1
+torchvision==0.20.1
+ultralytics==8.4.267
+opencv-python==5.1.0.95
+Pillow==12.3.0
+numpy==2.2.6
+matplotlib==3.10.9
+scikit-learn==1.7.2
+tqdm==4.70.2
